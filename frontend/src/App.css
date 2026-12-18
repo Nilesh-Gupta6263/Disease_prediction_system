@@ -1,0 +1,4 @@
+/* The visual system lives in style.css. This file keeps the app shell layout local. */
+.app {
+  min-height: 100vh;
+}
